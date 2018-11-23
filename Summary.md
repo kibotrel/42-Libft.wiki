@@ -1,1 +1,3 @@
-Welcome to the 42-Libft wiki!
+Welcome to the 42-Libft wiki! Each following function is documented : 
+
+* [ft_atoi](tett)

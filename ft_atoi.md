@@ -1,6 +1,5 @@
-```C
-    int     ft_atoi(char *str)
-```
+
+    [int     ft_atoi(char *str)](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_atoi.c)
 
 **Description :**
 

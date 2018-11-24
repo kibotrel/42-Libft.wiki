@@ -4,7 +4,7 @@ int     ft_atoi(char *str)
 
 **Description :**
 
-Function that takes a string in parameter and convert it to an integer. It first skips set characters considered "blank" and stop at the first sign `+` or `-` and then convert the following portion until it reaches either a non numeric character or the string's end.
+Convert a string into an integer. It first skips set characters considered "blank" and then convert the following portion until it reaches either a non numeric character or the string's end.
 
 **Return Value :**
 

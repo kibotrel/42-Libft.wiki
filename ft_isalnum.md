@@ -1,13 +1,13 @@
 ```C
-size_t    ft_isalnum(char c)
+int     ft_isalnum(int c)
 ```
 
 **Description :**
 
-Set the first `n` bytes in the memory area pointed by `s` to the value `\0`.
+Checks if the given integer `c` is an alphanumeric ASCII code or not.
 
 **Return Value :**
 
-Nothing.
+The function returns `1` if it's an alphanumeric ASCII code otherwise, `0` is returned.
 
 [**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_isalnum.c)

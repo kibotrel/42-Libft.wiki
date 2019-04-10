@@ -10,4 +10,4 @@ Print the string `desc` on the standard output and exit with the value `error`.
 
 Nothing.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_print_error)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_print_error.c)

@@ -1,0 +1,13 @@
+```C
+void	ft_putchar_fd(char c, int fd)
+```
+
+**Description :**
+
+Print the character `c` on the given filedescriptor `fd`.
+
+**Return Value :**
+
+Nothing.
+
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_putchar_fd.c)

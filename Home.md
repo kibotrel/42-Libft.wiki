@@ -20,15 +20,39 @@ Welcome to the 42-Libft wiki! Each following function is documented :
 * [ft_isspace](https://github.com/kibotrel/42-Libft/wiki/ft_isspace)
 * [ft_memcmp](https://github.com/kibotrel/42-Libft/wiki/ft_memcmp)
 * [ft_numlen](https://github.com/kibotrel/42-Libft/wiki/ft_numlen)
+* [ft_strcmp](https://github.com/kibotrel/42-Libft/wiki/ft_strcmp)
+* [ft_strequ](https://github.com/kibotrel/42-Libft/wiki/ft_strequ)
+* [ft_strncmp](https://github.com/kibotrel/42-Libft/wiki/ft_strncmp)
+* [ft_strnequ](https://github.com/kibotrel/42-Libft/wiki/ft_strnequ)
 
 **String manipulation functions**
 * [ft_char_count](https://github.com/kibotrel/42-Libft/wiki/ft_char_count)
 * [ft_char_rcount](https://github.com/kibotrel/42-Libft/wiki/ft_char_rcount)
+* [ft_strcat](https://github.com/kibotrel/42-Libft/wiki/ft_strcat)
+* [ft_strchr](https://github.com/kibotrel/42-Libft/wiki/ft_strchr)
+* [ft_strcpy](https://github.com/kibotrel/42-Libft/wiki/ft_strcpy)
+* [ft_strdup](https://github.com/kibotrel/42-Libft/wiki/ft_strdup)
+* [ft_strjoin](https://github.com/kibotrel/42-Libft/wiki/ft_strjoin)
+* [ft_strlen](https://github.com/kibotrel/42-Libft/wiki/ft_strlen)
+* [ft_strlowcase](https://github.com/kibotrel/42-Libft/wiki/ft_strlowcase)
+* [ft_strncat](https://github.com/kibotrel/42-Libft/wiki/ft_strncat)
+* [ft_strncpy](https://github.com/kibotrel/42-Libft/wiki/ft_strncpy)
+* [ft_strnstr](https://github.com/kibotrel/42-Libft/wiki/ft_strnstr)
+* [ft_strrev](https://github.com/kibotrel/42-Libft/wiki/ft_strrev)
+* [ft_strsplit](https://github.com/kibotrel/42-Libft/wiki/ft_strsplit)
+* [ft_strstr](https://github.com/kibotrel/42-Libft/wiki/ft_strstr)
+* [ft_strsub](https://github.com/kibotrel/42-Libft/wiki/ft_strsub)
+* [ft_strtrim](https://github.com/kibotrel/42-Libft/wiki/ft_strtrim)
+* [ft_strupcase](https://github.com/kibotrel/42-Libft/wiki/ft_strupcase)
+* [ft_word_count](https://github.com/kibotrel/42-Libft/wiki/ft_word_count)
+* [ft_word_length](https://github.com/kibotrel/42-Libft/wiki/ft_word_length)
 
 **Conversion functions**
 * [ft_atoi](https://github.com/kibotrel/42-Libft/wiki/ft_atoi)
 * [ft_itoa](https://github.com/kibotrel/42-Libft/wiki/ft_itoa)
 * [ft_itoa_base](https://github.com/kibotrel/42-Libft/wiki/ft_itoa_base)
+* [ft_tolower](https://github.com/kibotrel/42-Libft/wiki/ft_tolower)
+* [ft_toupper](https://github.com/kibotrel/42-Libft/wiki/ft_toupper)
 
 **Memory manipulation functions**
 * [ft_bzero](https://github.com/kibotrel/42-Libft/wiki/ft_bzero)
@@ -38,6 +62,7 @@ Welcome to the 42-Libft wiki! Each following function is documented :
 * [ft_memcpy](https://github.com/kibotrel/42-Libft/wiki/ft_memcpy)
 * [ft_memmove](https://github.com/kibotrel/42-Libft/wiki/ft_memmove)
 * [ft_memset](https://github.com/kibotrel/42-Libft/wiki/ft_memset)
+* [ft_strnew](https://github.com/kibotrel/42-Libft/wiki/ft_strnew)
 
 **File manipulation functions**
 * [ft_get_next_line](https://github.com/kibotrel/42-Libft/wiki/ft_get_next_line)

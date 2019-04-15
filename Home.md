@@ -8,8 +8,8 @@ Welcome to the 42-Libft wiki! Each following function is documented :
 * [ft_putendl_fd](https://github.com/kibotrel/42-Libft/wiki/ft_putendl_fd)
 * [ft_putnbr](https://github.com/kibotrel/42-Libft/wiki/ft_putnbr)
 * [ft_putnbr_fd](https://github.com/kibotrel/42-Libft/wiki/ft_putnbr_fd)
-* [ft_putstr](https://github.com/kibotrel/42-Libft/wiki/ft_putchar)
-* [ft_putstr_fd](https://github.com/kibotrel/42-Libft/wiki/ft_putchar_fd)
+* [ft_putstr](https://github.com/kibotrel/42-Libft/wiki/ft_putstr)
+* [ft_putstr_fd](https://github.com/kibotrel/42-Libft/wiki/ft_putstr_fd)
 
 **Control functions**
 * [ft_isalnum](https://github.com/kibotrel/42-Libft/wiki/ft_isalnum)

@@ -1,0 +1,13 @@
+```C
+void	ft_putendl_fd(char const *s, int fd)
+```
+
+**Description :**
+
+Print the string `c` followed by a `\n` on the given filedescriptor `fd`.
+
+**Return Value :**
+
+Nothing.
+
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_putendl_fd.c)

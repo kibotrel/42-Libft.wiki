@@ -4,7 +4,7 @@ int     ft_isspace(int c)
 
 **Description :**
 
-Checks if the given integer `c` is either `  `, `\t`, `\n`, `\r`, `\v` or `\f` ASCII code considered as spaces.
+Checks if the given integer `c` is either `' '`, `'\t'`, `'\n'`, `'\r'`, `'\v'` or `'\f'` ASCII code considered as spaces.
 
 **Return Value :**
 

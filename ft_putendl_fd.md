@@ -4,7 +4,7 @@ void	ft_putendl_fd(char const *s, int fd)
 
 **Description :**
 
-Print the string `c` followed by a `\n` on the given filedescriptor `fd`.
+Print the string `s` followed by a `\n` on the given filedescriptor `fd`.
 
 **Return Value :**
 

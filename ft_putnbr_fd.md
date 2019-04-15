@@ -1,0 +1,13 @@
+```C
+void	ft_putnbr_fd(int nb, int fd)
+```
+
+**Description :**
+
+Print the integer `nb` on the given filedescriptor `fd`.
+
+**Return Value :**
+
+Nothing.
+
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_putnbr_fd.c)

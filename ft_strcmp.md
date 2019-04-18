@@ -4,7 +4,7 @@ int	ft_strcmp(const char *s1, const char *s2)
 
 **Description :**
 
-Compare every single characters in the given strings `s1` and `s2`. 
+Compare every characters in the given strings `s1` and `s2`. 
 
 **Return Value :**
 

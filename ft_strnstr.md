@@ -4,7 +4,7 @@ char	*ft_strnstr(const char *haystack, const char *needle, size_t n)
 
 **Description :**
 
-Search the first occurrence of the string `needle` into the string `haystack` until `n` characters are check in `haystack`.
+Search the first occurrence of the string `needle` into the string `haystack` until `n` characters are checked in `haystack`.
 
 **Return Value :**
 

@@ -4,7 +4,7 @@ char	*ft_strlowcase(char *str)
 
 **Description :**
 
-Transform any uppercase character in the given string `str` by its lowercase equivalent. 
+Transform every uppercase characters in the given string `str` by its lowercase equivalent. 
 
 **Return Value :**
 

@@ -4,7 +4,7 @@ int	ft_word_length(char const *s, int i, char c)
 
 **Description :**
 
-Compute the size of the string's portion starting at index `i` until either the first occurrence of the character `c` or string's end is reached.
+Compute the size of the string's portion of `s` starting at index `i` until either the first occurrence of the character `c` or string's end is reached.
 
 **Return Value :**
 

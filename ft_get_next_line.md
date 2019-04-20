@@ -4,7 +4,7 @@ int	ft_get_next_line(const int fd, char **line)
 
 **Description :**
 
-Reads on the file-descriptor `fd` the current line and copies it into `line`.
+Reads on the file-descriptor `fd` the current line and copies it into the memory address of the string `line`.
 
 **Return Value :**
 

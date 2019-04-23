@@ -26,8 +26,8 @@ Welcome to the 42-Libft wiki! Each following function is documented :
 * [ft_strnequ](https://github.com/kibotrel/42-Libft/wiki/ft_strnequ)
 
 **String manipulation functions**
-* [ft_char_count](https://github.com/kibotrel/42-Libft/wiki/ft_char_count)
-* [ft_char_rcount](https://github.com/kibotrel/42-Libft/wiki/ft_char_rcount)
+* [ft_charcount](https://github.com/kibotrel/42-Libft/wiki/ft_char_count)
+* [ft_charrcount](https://github.com/kibotrel/42-Libft/wiki/ft_char_rcount)
 * [ft_strcat](https://github.com/kibotrel/42-Libft/wiki/ft_strcat)
 * [ft_strchr](https://github.com/kibotrel/42-Libft/wiki/ft_strchr)
 * [ft_strcpy](https://github.com/kibotrel/42-Libft/wiki/ft_strcpy)
@@ -44,8 +44,8 @@ Welcome to the 42-Libft wiki! Each following function is documented :
 * [ft_strsub](https://github.com/kibotrel/42-Libft/wiki/ft_strsub)
 * [ft_strtrim](https://github.com/kibotrel/42-Libft/wiki/ft_strtrim)
 * [ft_strupcase](https://github.com/kibotrel/42-Libft/wiki/ft_strupcase)
-* [ft_word_count](https://github.com/kibotrel/42-Libft/wiki/ft_word_count)
-* [ft_word_length](https://github.com/kibotrel/42-Libft/wiki/ft_word_length)
+* [ft_wordcount](https://github.com/kibotrel/42-Libft/wiki/ft_word_count)
+* [ft_wordlength](https://github.com/kibotrel/42-Libft/wiki/ft_word_length)
 
 **Conversion functions**
 * [ft_atoi](https://github.com/kibotrel/42-Libft/wiki/ft_atoi)

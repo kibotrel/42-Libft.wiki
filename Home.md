@@ -20,6 +20,7 @@ Welcome to the 42-Libft wiki! Each following function is documented :
 * [ft_isdigit](https://github.com/kibotrel/42-Libft/wiki/ft_isdigit)
 * [ft_isprint](https://github.com/kibotrel/42-Libft/wiki/ft_isprint)
 * [ft_isspace](https://github.com/kibotrel/42-Libft/wiki/ft_isspace)
+* ft_isvalidname
 * [ft_memcmp](https://github.com/kibotrel/42-Libft/wiki/ft_memcmp)
 * [ft_numlen](https://github.com/kibotrel/42-Libft/wiki/ft_numlen)
 * [ft_strcmp](https://github.com/kibotrel/42-Libft/wiki/ft_strcmp)

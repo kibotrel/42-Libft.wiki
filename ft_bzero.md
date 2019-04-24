@@ -10,4 +10,4 @@ Set the first `n` bytes in the memory area pointed by `s` to the value `\0`.
 
 Nothing.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_bzero.c)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/memory/ft_bzero.c)

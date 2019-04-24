@@ -10,4 +10,4 @@ Duplicates the string `s1`.
 
 The function returns a new allocated string where `s1` is copied followed by a `\0`.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_strdup.c)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/string/ft_strdup.c)

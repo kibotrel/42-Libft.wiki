@@ -10,4 +10,4 @@ Appends the string `s2` at the end of the string `s1`.
 
 The function returns the string `s1` in which `s2` was added.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_strcat.c)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/string/ft_strcat.c)

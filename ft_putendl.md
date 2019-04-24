@@ -10,4 +10,4 @@ Print the string `s` followed by a `\n` on the standard output.
 
 Nothing.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_putendl.c)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/display/ft_putendl.c)

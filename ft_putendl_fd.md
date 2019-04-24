@@ -10,4 +10,4 @@ Print the string `s` followed by a `\n` on the given filedescriptor `fd`.
 
 Nothing.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_putendl_fd.c)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/display/ft_putendl_fd.c)

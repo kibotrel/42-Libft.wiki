@@ -8,6 +8,6 @@ Compute the size of the string's portion of `s` starting at index `i` until eith
 
 **Return Value :**
 
-The function returns the size of the string's portion. 
+The function returns the size of the string's portion.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_wordlength.c)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/control/ft_wordlength.c)

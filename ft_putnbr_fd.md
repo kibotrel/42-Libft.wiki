@@ -10,4 +10,4 @@ Print the integer `nb` on the given filedescriptor `fd`.
 
 Nothing.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_putnbr_fd.c)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/display/ft_putnbr_fd.c)

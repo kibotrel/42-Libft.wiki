@@ -10,4 +10,4 @@ Computes the length of the string `s`.
 
 The function returns the calculated length of the string `s`.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_strlen.c)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/control/ft_strlen.c)

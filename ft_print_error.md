@@ -10,4 +10,4 @@ Print the string `desc` on the standard output and exit the program with the val
 
 Nothing.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_print_error.c)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/display/ft_print_error.c)

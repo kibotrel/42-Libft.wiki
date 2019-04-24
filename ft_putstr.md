@@ -10,4 +10,4 @@ Print the string `s` on the standard output.
 
 Nothing.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_putstr.c)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/display/ft_putstr.c)

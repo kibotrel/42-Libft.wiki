@@ -10,4 +10,4 @@ Print the given integer `nb` on the standard output.
 
 Nothing.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/ft_putnbr.c)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/display/ft_putnbr.c)

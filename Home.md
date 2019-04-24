@@ -57,13 +57,13 @@ Welcome to the 42-Libft wiki! Each following function is documented :
 
 **Memory manipulation functions**
 * [ft_bzero](https://github.com/kibotrel/42-Libft/wiki/ft_bzero)
-* [ft_memalloc](https://github.com/kibotrel/42-Libft/wiki/ft_bmemalloc)
-* [ft_memccpy](https://github.com/kibotrel/42-Libft/wiki/ft_memccpy)
-* [ft_memchr](https://github.com/kibotrel/42-Libft/wiki/ft_memchr)
-* [ft_memcpy](https://github.com/kibotrel/42-Libft/wiki/ft_memcpy)
-* [ft_memmove](https://github.com/kibotrel/42-Libft/wiki/ft_memmove)
-* [ft_memset](https://github.com/kibotrel/42-Libft/wiki/ft_memset)
-* [ft_strnew](https://github.com/kibotrel/42-Libft/wiki/ft_strnew)
+* ft_memalloc
+* ft_memccpy
+* ft_memchr
+* ft_memcpy
+* ft_memmove
+* ft_memset
+* ft_strnew
 
 **File manipulation functions**
 * [ft_get_next_line](https://github.com/kibotrel/42-Libft/wiki/ft_get_next_line)

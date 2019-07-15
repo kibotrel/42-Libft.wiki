@@ -67,3 +67,12 @@ Welcome to the 42-Libft wiki! Each following function is documented :
 
 **File manipulation functions**
 * [ft_get_next_line](https://github.com/kibotrel/42-Libft/wiki/ft_get_next_line)
+
+**Maths functions**
+* [ft_abs](https://github.com/kibotrel/42-Libft/wiki/ft_abs)
+* [ft_average](https://github.com/kibotrel/42-Libft/wiki/ft_average)
+* [ft_degrees](https://github.com/kibotrel/42-Libft/wiki/ft_degrees)
+* [ft_fabs](https://github.com/kibotrel/42-Libft/wiki/ft_fabs)
+* [ft_int](https://github.com/kibotrel/42-Libft/wiki/ft_int)
+* [ft_radians](https://github.com/kibotrel/42-Libft/wiki/ft_radians)
+* [ft_short](https://github.com/kibotrel/42-Libft/wiki/ft_short)

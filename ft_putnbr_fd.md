@@ -4,7 +4,7 @@ void	ft_putnbr_fd(int nb, int fd)
 
 **Description :**
 
-Print the integer `nb` on the given filedescriptor `fd`.
+Prints the integer `nb` on the given filedescriptor `fd`.
 
 **Return Value :**
 

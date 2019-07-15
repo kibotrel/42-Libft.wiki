@@ -4,7 +4,7 @@ void	*ft_memmove(void *dst, const void *src, size_t len)
 
 **Description :**
 
-Copy `n` bytes of memory area `src` to `dst` one. This process is non destructive.
+Copies `n` bytes of memory area `src` to `dst` one. This process is non destructive.
 
 **Return Value :**
 

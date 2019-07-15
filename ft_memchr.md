@@ -4,7 +4,7 @@ void	*ft_memchr(const void *s, int c, size_t n)
 
 **Description :**
 
-Analyze the `n` first bytes of memory area `s` until the value `c` is found.
+Analyzes the `n` first bytes of memory area `s` until the value `c` is found.
 
 **Return Value :**
 

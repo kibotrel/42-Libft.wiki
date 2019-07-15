@@ -4,7 +4,7 @@ char	*ft_strnew(size_t size)
 
 **Description :**
 
-Allocate a new string of `size` bytes and put everyone on the value `\0`
+Allocates a new string of `size` bytes and put everyone on the value `\0`
 
 **Return Value :**
 

@@ -4,7 +4,7 @@ void	ft_putstr(char const *s)
 
 **Description :**
 
-Print the string `s` on the standard output.
+Prints the string `s` on the standard output.
 
 **Return Value :**
 

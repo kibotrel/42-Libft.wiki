@@ -4,7 +4,7 @@ void	*ft_memccpy(void *dst, const void *src, int c, size_t n)
 
 **Description :**
 
-Copy at most `n` bytes from memory area `src` to `dst` one. This process ends if `n` bytes are copied or whenever the byte `c` is found in `dst` area.
+Copies at most `n` bytes from memory area `src` to `dst` one. This process ends if `n` bytes are copied or whenever the byte `c` is found in `dst` area.
 
 **Return Value :**
 

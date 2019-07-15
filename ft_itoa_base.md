@@ -4,7 +4,7 @@ char	*ft_itoa_base(int value, int base)
 
 **Description :**
 
-Convert an integer `n` expressed in base `base` between **2** and **16** into a string.
+Converts an integer `n` expressed in base `base` between **2** and **16** into a string.
 
 **Return Value :**
 

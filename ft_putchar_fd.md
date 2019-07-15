@@ -4,7 +4,7 @@ void	ft_putchar_fd(char c, int fd)
 
 **Description :**
 
-Print the character `c` on the given filedescriptor `fd`.
+Prints the character `c` on the given filedescriptor `fd`.
 
 **Return Value :**
 

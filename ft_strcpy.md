@@ -8,6 +8,6 @@ Copies the string `src` into the string `dst`.
 
 **Return Value :**
 
-The function returns the string `dst` where `src` was copied followed by a `\0`.
+Returns the string `dst` where `src` was copied followed by a `\0`.
 
 [**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/string/ft_strcpy.c)

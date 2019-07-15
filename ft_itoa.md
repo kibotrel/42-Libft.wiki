@@ -4,7 +4,7 @@ char	*ft_itoa(int n)
 
 **Description :**
 
-Convert an integer `n` into a string.
+Converts an integer `n` into a string.
 
 **Return Value :**
 

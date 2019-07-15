@@ -8,6 +8,6 @@ Allocates a string that is a sub-string of `s` starting from `start` index with 
 
 **Return Value :**
 
-The function returns the allocated sub-string.
+Returns the allocated sub-string.
 
 [**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/string/ft_strsub.c)

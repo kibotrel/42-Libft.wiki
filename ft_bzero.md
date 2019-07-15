@@ -4,7 +4,7 @@ void    ft_bzero(void *s, size_t n)
 
 **Description :**
 
-Set the first `n` bytes in the memory area pointed by `s` to the value `\0`.
+Sets the first `n` bytes in the memory area pointed by `s` to the value `\0`.
 
 **Return Value :**
 

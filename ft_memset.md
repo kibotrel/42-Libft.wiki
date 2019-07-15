@@ -4,7 +4,7 @@ void	*ft_memset(void *b, int c, size_t len)
 
 **Description :**
 
-Put the firsts `len` bytes of the memory area `b` to the value `c`.
+Puts the firsts `len` bytes of the memory area `b` to the value `c`.
 
 **Return Value :**
 

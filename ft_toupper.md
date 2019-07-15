@@ -8,6 +8,6 @@ Converts the given integer `c` if it's an lowercase alphabetical ASCII code into
 
 **Return Value :**
 
-The function returns the uppercase counterpart of the ASCII code `c` if it's an lowercase alphabetical character otherwise `c` is returned.
+Returns the uppercase counterpart of the ASCII code `c` if it's an lowercase alphabetical character otherwise `c` is returned.
 
 [**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/conversion/ft_toupper.c)

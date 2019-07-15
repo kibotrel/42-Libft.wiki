@@ -8,6 +8,6 @@ Appends `n` characters of the string `s2` at the end of the string `s1`.
 
 **Return Value :**
 
-The function returns the string `s1` after concatenation followed by `\0`.
+Returns the string `s1` after concatenation followed by `\0`.
 
 [**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/string/ft_strncat.c)

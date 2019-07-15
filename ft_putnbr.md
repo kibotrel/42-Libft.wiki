@@ -4,7 +4,7 @@ void	ft_putnbr(int nb)
 
 **Description :**
 
-Print the given integer `nb` on the standard output.
+Prints the given integer `nb` on the standard output.
 
 **Return Value :**
 

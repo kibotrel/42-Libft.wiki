@@ -4,7 +4,7 @@ void	*ft_memcpy(void *dst, const void *src, size_t n)
 
 **Description :**
 
-Copy `n` bytes from memory area `src` to `dst` one. Theses two areas shouldn't overlap, if so, use [ft_memmove()](https://github.com/kibotrel/42-Libft/wiki/ft_memmove).
+Copies `n` bytes from memory area `src` to `dst` one. Theses two areas shouldn't overlap, if so, use [ft_memmove()](https://github.com/kibotrel/42-Libft/wiki/ft_memmove).
 
 **Return Value :**
 

@@ -4,7 +4,7 @@ void	ft_putchar(char c)
 
 **Description :**
 
-Print the character `c` on the standard output.
+Prints the character `c` on the standard output.
 
 **Return Value :**
 

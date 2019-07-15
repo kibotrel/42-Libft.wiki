@@ -4,7 +4,7 @@ void	ft_putendl(char const *s)
 
 **Description :**
 
-Print the string `s` followed by a `\n` on the standard output.
+Prints the string `s` followed by a `\n` on the standard output.
 
 **Return Value :**
 

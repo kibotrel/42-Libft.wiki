@@ -4,7 +4,7 @@ void	ft_putstr_fd(char const *s, int fd)
 
 **Description :**
 
-Print the string `s` on the given filedescriptor `fd`.
+Prints the string `s` on the given filedescriptor `fd`.
 
 **Return Value :**
 

@@ -1,13 +1,13 @@
 ```C
-int ft_abs(int value)
+double  ft_average(double *value, int n)
 ```
 
 **Description :**
 
-Returns the non signed version of the given `value`.
+Compute the average value of the first `n` elements of array `value`.
 
 **Return Value :**
 
-Always returns absolute value of any given integer.
+Return the computed value or 0 if `n <= 0`.
 
-[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/maths/ft_abs.c)
+[**Source code**](https://github.com/kibotrel/42-Libft/blob/master/srcs/maths/ft_average.c)

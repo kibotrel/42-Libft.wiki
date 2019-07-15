@@ -4,7 +4,7 @@ double  ft_average(double *value, int n)
 
 **Description :**
 
-Compute the average value of the first `n` elements of array `value`.
+Computes the average value of the first `n` elements of array `value`.
 
 **Return Value :**
 
